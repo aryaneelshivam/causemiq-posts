@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900" role="img" aria-labelledby="title desc">
+  <title id="title">AI and Publication Economics</title>
+  <desc id="desc">Abstract cover image about AI, writing systems, and publishing economics.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#1f1a17" />
+      <stop offset="100%" stop-color="#4f2d1d" />
+    </linearGradient>
+  </defs>
+  <rect width="1600" height="900" fill="url(#bg)" />
+  <path d="M180 640 C420 360, 720 760, 980 420 S1400 240, 1480 520" fill="none" stroke="#f2d6bb" stroke-width="18" opacity="0.8" />
+  <path d="M160 700 C420 420, 700 820, 980 500 S1380 300, 1460 600" fill="none" stroke="#c55b2a" stroke-width="10" opacity="0.9" />
+  <text x="120" y="210" fill="#f7ebdd" font-family="Georgia, serif" font-size="98" font-weight="700">AI and Publication Economics</text>
+  <text x="126" y="290" fill="#efc8aa" font-family="Arial, sans-serif" font-size="34">Research, distribution, and monetization under changing incentives.</text>
+</svg>
